@@ -29,7 +29,7 @@ def load_data():
     activity = pd.read_sas("PAQ_H.xpt")
     demographics = pd.read_sas("DEMO_H.xpt")
 
-    # Match the four datasets using the participant ID.
+    # match the four datasets using the participant ID.
     merged = cognitive.merge(sleep, on="SEQN", how="inner")
     merged = merged.merge(activity, on="SEQN", how="inner")
     merged = merged.merge(demographics, on="SEQN", how="inner")
@@ -105,7 +105,7 @@ def analyze_importance(model, X_test, y_test, name):
     Uses the test features and scores to measure permutation importance
     for the given model. Prints the results and saves a plot using name.
     """
-    # Shuffle each predictor to measure how much the R-squared changes.
+    # shuffle each predictor to measure how much the R-squared changes.
     importance = permutation_importance(
         model,
         X_test,
@@ -145,7 +145,7 @@ def compare_age_groups(models, X_test, y_test):
     results = X_test.copy()
     results["Actual"] = y_test
 
-    # Left-inclusive bins put ages 70 and 80 in the next group.
+    # Group participants by age, with 70 and 80 starting new groups.
     results["Age Group"] = pd.cut(
         results["RIDAGEYR"],
         bins=[60, 70, 80, float("inf")],
@@ -187,7 +187,7 @@ def compare_age_groups(models, X_test, y_test):
 
 def compare_cross_validation(X, y):
     """
-    Compares models using five-fold cross-validation on features X
+    compares models using five-fold cross-validation on features X
     and scores y. Saves a plot and returns mean scores and deviations.
     """
     folds = KFold(
