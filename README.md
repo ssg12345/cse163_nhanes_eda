@@ -1,6 +1,6 @@
 Lifestyle Factors and Cognitive Performance
 
-Sahana Ganesan (CSE 163 AB | Autumn 2026)
+Sahana Ganesan | CSE 163 AB | Autumn 2026
 
 Overview
 
@@ -12,7 +12,7 @@ I used Python 3 along with pandas, matplotlib, and scikit-learn to analyze the d
 
 Dataset Setup
 
-Four datasets were obtained from the NHANES 2013–2014 database on the CDC website: CFQ_H.xpt (cognitive functioning), SLQ_H.xpt (sleep), PAQ_H.xpt (physical activity), and DEMO_H.xpt (demographic information). Download these files and place them in the same directory as the Python scripts, keeping their original file names.
+Four datasets were obtained from the NHANES 2013–2014 database on the CDC website: CFQ_H.xpt (cognitive functioning), SLQ_H.xpt (sleep), PAQ_H.xpt (physical activity), and DEMO_H.xpt (demographic information). All four datasets are already included in the cse_163_project folder alongside the Python scripts, so no additional data downloads are necessary.
 
 File Descriptions
 
@@ -26,14 +26,16 @@ Contains the code used to build and evaluate three predictive models: a baseline
 
 test_eda.py
 
-Tests both the data-cleaning and model evaluation functions using smaller datasets with known expected outputs.
+Tests the data-cleaning function using a smaller dataset with known expected outputs.
 
 Running the Project
 
-Download or clone the GitHub repository and open the project folder. After installing the required libraries and placing the datasets in the same directory as the Python files, run python3 eda.py followed by python3 modeling.py.
+First, clone the GitHub repository using git clone https://github.com/ssg12345/cse163_nhanes_eda.git and navigate to the project directory using cd cse163_nhanes_eda/cse_163_project. After installing the required libraries, run python3 eda.py followed by python3 modeling.py.
 
 The numerical results from my analysis are displayed in the terminal, and the graphs are saved as PNG files in the project directory. I used a fixed random seed of 42 throughout the modeling portion so that my results could be reproduced.
 
 Testing
 
-The tests can be run using python3 test_eda.py. If all tests pass, the message "All tests passed!" will appear in the terminal. I also checked my code for style errors using flake8. This can be installed using python3 -m pip install flake8 and run using python3 -m flake8 eda.py modeling.py test_eda.py.
+The tests can be run using python3 test_eda.py. If all tests pass, the message "All tests passed!" will appear in the terminal.
+
+I also checked my code for style errors using flake8. This can be installed using python3 -m pip install flake8 and run using python3 -m flake8 eda.py modeling.py test_eda.py.
