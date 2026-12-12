@@ -8,17 +8,17 @@ I analyzed the relationships between age, sleep duration, physical activity, and
 
 Required Libraries
 
-I used Python 3 along with pandas, matplotlib, and scikit-learn to analyze the data, create visualizations, and build predictive models. These libraries can be installed in the terminal using python3 -m pip install pandas matplotlib scikit-learn scipy.
+I used Python 3 along with pandas, matplotlib, scikit-learn, and SciPy to analyze the data, create visualizations, conduct statistical tests, and build predictive models. These libraries can be installed in the terminal using python3 -m pip install pandas matplotlib scikit-learn scipy
 
 Dataset Setup
 
-Four datasets were obtained from the NHANES 2013–2014 database on the CDC website: CFQ_H.xpt (cognitive functioning), SLQ_H.xpt (sleep), PAQ_H.xpt (physical activity), and DEMO_H.xpt (demographic information). All four datasets are already included in the cse_163_project folder alongside the Python scripts, so no additional data downloads are necessary.
+Four datasets were used from the NHANES 2013–2014 database on the CDC website: CFQ_H.xpt (cognitive functioning), SLQ_H.xpt (sleep), PAQ_H.xpt (physical activity), and DEMO_H.xpt (demographic information). All four datasets are already included in the cse_163_project folder alongside the Python scripts, so no additional data downloads are necessary.
 
 File Descriptions
 
 eda.py
 
-Combines and cleans the four datasets. I used this file for the exploratory portion of my analysis, which involved generating descriptive statistics, calculating correlations, and producing visualizations. It also checks for potential outliers and duplicate participant IDs.
+Combines and cleans the four datasets. I used this file for the exploratory portion of my analysis, which involved generating descriptive statistics, calculating correlations, and producing visualizations. It also checks for potential outliers and duplicate participant IDs. I conducted statistical significance tests using SciPy.
 
 modeling.py
 
@@ -26,7 +26,7 @@ Contains the code used to build and evaluate three predictive models: a baseline
 
 test_eda.py
 
-Tests the data-cleaning function using a smaller dataset with known expected outputs.
+Tests the data-cleaning and model evaluation functions using smaller datasets with known expected outputs.
 
 Running the Project
 
