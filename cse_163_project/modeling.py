@@ -364,6 +364,7 @@ def main():
     y = data["CFDDS"]
 
     # Keep 20% of the data separate for final model evaluation.
+    # Use a fixed random state to reproduce the results in my report.
     X_train, X_test, y_train, y_test = train_test_split(
         X, y, test_size=0.2, random_state=42
     )
