@@ -8,7 +8,7 @@ I analyzed the relationships between age, sleep duration, physical activity, and
 
 Required Libraries
 
-I used Python 3 along with pandas, matplotlib, and scikit-learn to analyze the data, create visualizations, and build predictive models. These libraries can be installed in the terminal using python3 -m pip install pandas matplotlib scikit-learn.
+I used Python 3 along with pandas, matplotlib, and scikit-learn to analyze the data, create visualizations, and build predictive models. These libraries can be installed in the terminal using python3 -m pip install pandas matplotlib scikit-learn scipy.
 
 Dataset Setup
 
