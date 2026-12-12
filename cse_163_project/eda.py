@@ -181,10 +181,9 @@ def significance_tests(data):
     print("Sleep p-value:", sleep_p)
     print("Activity t-statistic:", t_stat)
     print("Activity p-value:", activity_p)
-
-    
-    # adjust for the three hypothesis tests.
     print("Adjusted significance level:", 0.05 / 3)
+
+
 def main():
     """
     Loads and combines the NHANES datasets, cleans the data,
