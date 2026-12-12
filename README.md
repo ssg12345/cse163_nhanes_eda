@@ -30,7 +30,7 @@ Tests the data-cleaning function using a smaller dataset with known expected out
 
 Running the Project
 
-First, clone the GitHub repository using git clone https://github.com/ssg12345/cse163_nhanes_eda.git and navigate to the project directory using cd cse163_nhanes_eda/cse_163_project. After installing the required libraries, run python3 eda.py followed by python3 modeling.py.
+Download or clone the GitHub repository and navigate to the cse_163_project folder. After installing the required libraries, run python3 eda.py followed by python3 modeling.py in the terminal.
 
 The numerical results from my analysis are displayed in the terminal, and the graphs are saved as PNG files in the project directory. I used a fixed random seed of 42 throughout the modeling portion so that my results could be reproduced.
 
